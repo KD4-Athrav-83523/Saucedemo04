@@ -26,7 +26,7 @@ test('@regression login test case', async ({ page }) => {
     console.log('Login successful!');
 });
 
-import { test, expect } from '@playwright/test';
+
 
 test('@e2e test case for saucededmo website', async ({ page }) => {
 
@@ -58,7 +58,7 @@ test('@e2e test case for saucededmo website', async ({ page }) => {
     console.log('Home page test completed successfully!');
 });
 
-import { test, expect } from '@playwright/test';
+
 
 test('@sanity login test case', async ({ page }) => {
 
